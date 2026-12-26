@@ -105,10 +105,15 @@ $$ LANGUAGE plpgsql SECURITY DEFINER SET search_path = public;
 -- Por defecto, PostgreSQL permite que PUBLIC (cualquier rol anónimo o autenticado) ejecute las funciones SECURITY DEFINER.
 -- Para solucionar las advertencias del linter y evitar ejecuciones indebidas via REST API / RPC, revocamos el permiso de ejecución.
 
-REVOKE EXECUTE ON FUNCTION public.is_superadmin() FROM PUBLIC, anon, authenticated;
-REVOKE EXECUTE ON FUNCTION public.is_maestro_or_admin() FROM PUBLIC, anon, authenticated;
+REVOKE EXECUTE ON FUNCTION public.is_superadmin() FROM PUBLIC, anon;
+REVOKE EXECUTE ON FUNCTION public.is_maestro_or_admin() FROM PUBLIC, anon;
 REVOKE EXECUTE ON FUNCTION public.protect_profile_fields() FROM PUBLIC, anon, authenticated;
 REVOKE EXECUTE ON FUNCTION public.handle_new_user() FROM PUBLIC, anon, authenticated;
+
+-- Las políticas RLS de profiles y contributions llaman a estas dos funciones con el rol de quien consulta.
+-- Sin este permiso, Explorar y Perfil fallan con "permission denied for function".
+GRANT EXECUTE ON FUNCTION public.is_superadmin() TO authenticated;
+GRANT EXECUTE ON FUNCTION public.is_maestro_or_admin() TO authenticated;
 
 -- Revocar privilegios en rls_auto_enable de forma segura si la función existe
 DO $$
