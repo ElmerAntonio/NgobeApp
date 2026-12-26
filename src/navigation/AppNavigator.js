@@ -76,11 +76,12 @@ export default function AppNavigator() {
   // Mostrar un indicador de carga mientras se verifica el estado de autenticación
   if (loading) {
     return (
-      <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center' }}>
+      <View style={{ flex: 1, justifyContent: 'center', alignItems: 'center', backgroundColor: theme.colors.background || '#0a0a0a' }}>
         <ActivityIndicator size="large" color={theme.colors.primary} />
       </View>
     );
   }
+
 
   return (
     <NavigationContainer>

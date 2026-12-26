@@ -14,3 +14,7 @@ overrides:
   "minimatch@^10.0.0": "^11.0.10"
   "glob@^13.0.0": "^14.0.6"
   "zod@^3.25.0": "^4.6.7"
+
+# Rutas cortas: sin esto, compilar Android en Windows supera el largo máximo.
+# pnpm 11 ya no lee este ajuste desde .npmrc.
+virtualStoreDirMaxLength: 40
