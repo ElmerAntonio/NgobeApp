@@ -103,6 +103,12 @@ importers:
         specifier: ^3.0.0
         version: 3.0.0(react-native@0.83.4(@babel/core@7.29.21)(react@19.2.0))
     devDependencies:
+      '@babel/core':
+        specifier: ^7.29.21
+        version: 7.29.21
+      '@babel/plugin-transform-modules-commonjs':
+        specifier: ^7.29.17
+        version: 7.29.17(@babel/core@7.29.21)
       babel-preset-expo:
         specifier: ^55.0.25
         version: 55.0.25(@babel/core@7.29.21)(@babel/runtime@7.29.20)(expo@55.0.32)(react-refresh@0.14.2)
