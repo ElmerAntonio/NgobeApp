@@ -32,11 +32,11 @@ jobs:
         with:
           version: 9
 
-      # Paso 3: Configurar Node.js versión 20
+      # Paso 3: Configurar Node.js versión 22
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 22
           cache: 'pnpm'
 
       # Paso 4: Instalar las dependencias usando pnpm
@@ -68,11 +68,11 @@ jobs:
         with:
           version: 9
 
-      # Paso 3: Configurar Node.js versión 20
+      # Paso 3: Configurar Node.js versión 22
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 22
           cache: 'pnpm'
 
       # Paso 4: Instalar las dependencias usando pnpm
