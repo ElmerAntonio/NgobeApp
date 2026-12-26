@@ -38,6 +38,7 @@
     "axios": "^1.23.0",
     "expo": "^55.0.32",
     "expo-av": "^16.0.8",
+    "expo-secure-store": "~55.0.18",
     "lru-cache": "^11.6.6",
     "react": "19.2.0",
     "react-native": "0.83.4",
