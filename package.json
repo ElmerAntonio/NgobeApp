@@ -38,6 +38,7 @@
     "axios": "^1.23.0",
     "expo": "^55.0.32",
     "expo-av": "^16.0.8",
+    "expo-secure-store": "~55.0.18",
     "lru-cache": "^11.6.6",
     "react": "19.2.0",
     "react-native": "0.83.4",
@@ -69,6 +70,8 @@
     "js-yaml": "^4.1.2"
   },
   "devDependencies": {
+    "@babel/core": "^7.29.21",
+    "@babel/plugin-transform-modules-commonjs": "^7.29.17",
     "babel-preset-expo": "^55.0.25",
     "eslint": "^8.57.1",
     "eslint-config-prettier": "^10.2.0",
