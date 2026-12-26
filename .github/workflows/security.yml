@@ -21,7 +21,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 22
       - name: Run pnpm audit
         run: pnpm audit --audit-level=moderate
         # Esto fallará y bloqueará el merge si hay vulnerabilidades moderadas o mayores
@@ -49,7 +49,7 @@ jobs:
       - name: Setup Node.js
         uses: actions/setup-node@v7
         with:
-          node-version: 20
+          node-version: 22
       - uses: pnpm/action-setup@v6
         with:
           version: 9
